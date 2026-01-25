@@ -165,6 +165,12 @@ include(":benchmark")
 include(":baseline-profile")
 include(":microbenchmark")
 include(":language-split-tests")
+
+// LibFakeGMS + LibFakeBilling + LibFakeLocale
+include(":lib:fakegms")
+include(":lib:fakebilling")
+include(":lib:fakelocale")
+
 // App project name
 project(":app").name = "Signal-Android"
 
